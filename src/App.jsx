@@ -4,7 +4,6 @@ import HowItWorks from './components/HowItWorks'
 import Story from './components/Story'
 import Product from './components/Product'
 import Footer from './components/Footer'
-import './App.css'
 export default function App() {
-  return <><Header/><main><Hero/><HowItWorks/><Story/><Product/></main><Footer/></>
+  return <div className="font-[Lato,Arial,sans-serif] text-[#292929]"><Header/><main><Hero/><HowItWorks/><Story/><Product/></main><Footer/></div>
 }
